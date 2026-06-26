@@ -1,0 +1,4 @@
+openai>=1.30.0
+
+# Optional: use a separate model as the judge for cleaner evaluation
+# openai>=1.30.0 already covers this — just set JUDGE_MODEL in .env
